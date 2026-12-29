@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - DhanaSetu</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #0d0d0d;
+            color: #e0e0e0;
+            line-height: 1.6;
+            margin: 0;
+            padding: 24px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #181818;
+            padding: 36px;
+            border-radius: 16px;
+            border: 1px solid #2a2a2a;
+        }
+        h1 { color: #D4AF37; border-bottom: 1px solid #333; padding-bottom: 12px; }
+        h2 { color: #ffffff; margin-top: 28px; }
+        ul { padding-left: 20px; }
+        li { margin-bottom: 8px; }
+        .highlight { color: #D4AF37; font-weight: bold; }
+        footer { margin-top: 32px; font-size: 0.85em; color: #888; border-top: 1px solid #222; padding-top: 16px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Privacy Policy for DhanaSetu</h1>
+        <p><strong>Effective Date:</strong> May 2026<br>
+        <strong>App Name:</strong> DhanaSetu - Day-to-Day Expense Tracker</p>
+
+        <p>DhanaSetu ("we", "our", or "us") is committed to protecting your privacy. This Privacy Policy explains how DhanaSetu collects, uses, and safeguards your information when you use our Android application.</p>
+
+        <h2>1. 100% Offline & Local Data Storage</h2>
+        <p>DhanaSetu is designed as an offline-first, privacy-focused application:</p>
+        <ul>
+            <li>All transaction records, categories, monthly budgets, saving goals, and app settings are stored <span class="highlight">100% locally on your device</span> in a local SQLite database.</li>
+            <li>We do NOT own or operate external cloud servers to store, backup, or transmit your personal financial records.</li>
+        </ul>
+
+        <h2>2. On-Device Notification Listener Service Usage</h2>
+        <p>DhanaSetu requests <code>BIND_NOTIFICATION_LISTENER_SERVICE</code> permission strictly for payment automation:</p>
+        <ul>
+            <li><strong>How it is used:</strong> To detect transaction confirmation alerts (e.g., UPI, bank SMS, or wallet notifications) and prompt you with an instant quick-add card to record your expense.</li>
+            <li><strong>On-Device Processing:</strong> Notification text is parsed strictly on your device in real-time.</li>
+            <li><strong>Zero Transmission:</strong> Notification content, financial amounts, merchant names, or bank details are <span class="highlight">NEVER uploaded, stored on cloud servers, shared, or sold to any third party</span>.</li>
+        </ul>
+
+        <h2>3. App Permissions Used</h2>
+        <ul>
+            <li><code>USE_BIOMETRIC</code>: Used strictly on-device to lock and unlock the app using your device’s fingerprint or face recognition.</li>
+            <li><code>POST_NOTIFICATIONS</code>: Used to show local transaction quick-add prompts and budget alert notifications.</li>
+            <li><code>NotificationListenerService</code>: Used strictly on-device for transaction detection as described above.</li>
+        </ul>
+
+        <h2>4. Data Sharing & Third-Party Services</h2>
+        <p>DhanaSetu does <strong>NOT</strong> share, sell, rent, or trade your personal or financial data with any third parties, advertisers, or data brokers.</p>
+
+        <h2>5. Data Retention & Deletion</h2>
+        <p>Since all data is stored locally on your device, you have complete control:</p>
+        <ul>
+            <li>You can delete individual transactions, categories, or clear all data via the in-app Settings menu.</li>
+            <li>Uninstalling the DhanaSetu app will permanently delete all stored data from your device.</li>
+        </ul>
+
+        <h2>6. Contact Us</h2>
+        <p>If you have any questions or suggestions about this Privacy Policy, please contact us at:<br>
+        <strong>Email:</strong>dhanaasetu@gmail.com</p>
+
+        <footer>
+            &copy; 2026 DhanaSetu. All rights reserved. Privacy-First Expense Management.
+        </footer>
+    </div>
+</body>
+</html>
